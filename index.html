@@ -1,0 +1,42 @@
+<!DOCTYPE HTML > 
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width , inital-scale=1.0">
+        <title>styled calcultor</title>
+        <script defer src="https://pyscript.net/latest/pyscript.js"></script>
+        <link rel="stylesheet" href="index.css">
+
+    </head>
+   
+    <body>
+
+    <div class="calcultor">
+        <div class="display">
+            <input type="text" id="result" value="0" readonly>
+        </div>
+        <br>
+        <div class="buttons">
+            <button onclick="appendvalue('7')">7</button>
+            <button onclick="appendvalue('8')">8</button>
+            <button onclick="appendvalue('9')">9</button>
+            <button class="operator"onclick="append('+')">+</button>
+            <button onclick="appendvalue('4')">4</button>
+            <button onclick="appendvalue('5')">5</button>
+            <button onclick="appendvalue('6')">6</button>
+            <button class="operator"onclick="append('-')">-</button>
+            <button onclick="appendvalue('1')">1</button>
+            <button onclick="appendvalue('2')">2</button>
+            <button onclick="appendvalue('3')">3</button>
+            <button class="operator"onclick="append('*')">*</button>
+            <button class="clear"onclick="clear('c')">c</button>
+            <button onclick="appendvalue('0')">0</button>
+            <button class="operator"onclick="append1('=')">=</button>
+            <button class="operator"onclick="append2('/')">/</button>
+
+        </div>
+    </div>
+   </body>
+   
+
+</html>
